@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>제임스 ♥ 조민주 초대합니다</title>
+
+<!-- 카톡 공유용 -->
+<meta property="og:title" content="제임스 ♥ 조민주 초대합니다" />
+<meta property="og:description" content="2025년 12월 30일, 김장쪼끼 입고 초대합니다." />
+<meta property="og:type" content="website" />
+
+<style>
+  body {
+    margin: 0;
+    font-family: 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif;
+    background: #fdfaf7;
+    color: #444;
+  }
+  section {
+    padding: 50px 20px;
+    text-align: center;
+  }
+  h1 {
+    font-size: 30px;
+    margin-bottom: 10px;
+  }
+  .date {
+    font-size: 16px;
+    color: #777;
+  }
+  .card {
+    background: #fff;
+    border-radius: 16px;
+    padding: 30px 20px;
+    max-width: 360px;
+    margin: 0 auto 30px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+  }
+  .gallery img {
+    width: 100%;
+    border-radius: 12px;
+    margin-bottom: 12px;
+  }
+  button {
+    background: #e6b8c4;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 24px;
+    font-size: 15px;
+    cursor: pointer;
+  }
+  .toggle {
+    display: none;
+    margin-top: 10px;
+    font-size: 15px;
+  }
+  input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 8px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    font-size: 14px;
+  }
+</style>
+
+<script>
+  function toggleAccount() {
+    const el = document.getElementById('account');
+    el.style.display = el.style.display === 'block' ? 'none' : 'block';
+  }
+
+  function addGuestbook() {
+    const name = document.getElementById('gname').value;
+    const msg = document.getElementById('gmsg').value;
+    if (!name || !msg) return alert('이름과 메시지를 입력해주세요');
+
+    const list = document.getElementById('guestList');
+    const item = document.createElement('p');
+    item.innerText = `${name} : ${msg}`;
+    list.prepend(item);
+
+    document.getElementById('gname').value = '';
+    document.getElementById('gmsg').value = '';
+  }
+</script>
+</head>
+
+<body>
+
+<section>
+  <h1>제임스 ♥ 조민주</h1>
+  <p class="date">2025년 12월 30일</p>
+</section>
+
+<section class="card">
+  <p>
+    제임스 ♥하튜♥ 조민주 <br />
+    서로의 하루가 되어<br />
+    평생을 함께 걸어가려 합니다.<br /><br />
+    따뜻한 마음으로 축복해 주세요.<br />
+    가 아니라 <br />
+    우리들의 씐나는 연말파뤼~~~~~~소리벗고 팬티벗어~~~~~~~~<br />
+    -준비물: 김장조끼, 음식 1pc, 흑백요리사를 다 본 나 <br />
+
+
+  </p>
+</section>
+
+<section class="card gallery">
+  <img src="photo1.jpg" />
+  <img src="photo2.jpg" />
+  <img src="photo3.jpg" />
+</section>
+
+<section class="card">
+  <h3>오시는 길</h3>
+  <p>명지국제5로 165<br />809동 1502호</p>
+  <button onclick="window.open('https://map.kakao.com/link/search/명지국제5로 165')">
+    카카오맵 보기
+  </button>
+</section>
+
+<section class="card">
+  <h3>연락하기</h3>
+  <button onclick="location.href='tel:01065492127'">
+    📞 010-6549-2127
+  </button>
+</section>
+
+<section class="card">
+  <h3>마음 전하실 곳</h3>
+  <button onclick="toggleAccount()">계좌번호 보기</button>
+  <div id="account" class="toggle">
+    <p>농협 월급통장 조민주 302-0391-0317-31</p>
+    <p>농협 조민주 302-0368-789-391</p>
+    <p>우리은행 조민주 1002-965-813021</p>
+    <p>카카오뱅크 조민주 3333-02-7787046</p>
+    </p> 농협 자유적금 조민주 302-1166-6431-51</p>
+    </p>농협 조민주의 주택청약 349-0628-1179-21</p>
+  </div>
+</section>
+
+<section class="card">
+  <h3>방명록</h3>
+  <input id="gname" placeholder="이름" />
+  <textarea id="gmsg" placeholder="축하 메시지"></textarea>
+  <button onclick="addGuestbook()">남기기</button>
+  <div id="guestList" style="margin-top:15px; text-align:left;"></div>
+</section>
+
+</body>
+</html>
